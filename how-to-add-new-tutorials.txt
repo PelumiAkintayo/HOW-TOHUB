@@ -1,0 +1,57 @@
+<div class="tutorial" data-category="food">
+
+
+<h3>
+Tutorial Title
+<span class="tag">Food</span>
+</h3>
+(To get the image and link to vid, go to the yt vid and click share/embedcode/copy/ and then paste)
+
+<ul class="ingredients">
+<li>Ingredients</li>
+</ul>
+
+<ol class="steps">
+<li>step</li>
+</ol>
+
+</div>
+
+
+
+
+
+
+
+MAKE THE TUTORIALS MORE DETAILED
+MAKE THE TUTORIALS MORE DETAILED
+MAKE THE TUTORIALS MORE DETAILED
+(copy from a source)
+
+
+
+
+
+use this link for inspiration
+(https://dribbble.com/shots/27030854-Website-Food-Website-Restaurant-food-Delivery-Website-Design)
+
+improve the homepage, the main page cant be ur homepage. 
+the homepage should talk about the site, and describe it.
+maybe a welcome, or animation.
+
+Add 1 or 2 buttons after the txt that says get started with us or check it out, more about us.
+Add images, better UI.
+
+and the txt section that describes the site, add 2 more paragrapghs with some 
+images on the side. Maybe what inspired you,
+
+Make a Footer!!!!(made in 2026,tm, logo, and others, or sources, get started 
+button in the Footer. check designs for Footer)
+
+Put urself like u were the one who wanted to use it.
+
+
+A second page after the homepage, the search page.
+ADD VIDEOS AND IMAGES, or make the images the the video thumbnail, thats linked to the video,
+and try to find a way to display whilst still staying on the website. (search how watch the video from the website)
+

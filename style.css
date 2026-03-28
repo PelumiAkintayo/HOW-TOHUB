@@ -1,0 +1,406 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #e0e0e0; /* medium grey background */
+  font-size: 16px;
+  color: #222;
+}
+
+/* Navbar (bright green) */
+.nav {
+  background: #27ae60; 
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+
+}
+
+.navbtns {
+font-size: large;
+display: flex;
+gap: 50px;
+}
+
+.descript{
+  padding-left: 150px;
+  width: 1150px;
+  max-width: fit-content;
+}
+
+
+
+.nav a img, #homeBtn {
+width: 100px;
+height: 20%;
+}
+
+.nav a.navBtn {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav a.navBtn:hover {
+  text-decoration: underline;
+}
+
+.nav input {
+  margin-left: auto;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  min-width: 120px;
+}
+
+
+/* Tutorial Cards (IMP) */
+.tutorial {
+  background: white;
+  padding: 15px 20px;
+  margin: 15px auto;
+  border-radius: 5px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  text-align: left;
+  color: #222;
+  transition: opacity 0.6s ease, transform 0.6s ease; /* slower fade */
+  opacity: 1;
+}
+
+
+.tutorial.hidden {
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  height: 0;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+}
+
+
+
+
+
+
+.tutorial:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.tutorial h3 {
+  margin-top: 0;
+}
+
+/* Ingredients list  */
+.tutorial .ingredients {
+  background: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  list-style-type: disc;
+}
+
+.tutorial .ingredients li {
+  margin-bottom: 5px;
+}
+
+/* Steps */
+.tutorial .steps {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+/* Scrollbar */
+body::-webkit-scrollbar {
+  width: 12px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #27ae60; /* matches navbar */
+  border-radius: 6px;
+  border: 3px solid #e0e0e0;
+}
+
+/* Firefox scrollbar */
+body {
+  scrollbar-width: thin;
+  scrollbar-color: #27ae60 #e0e0e0;
+}
+
+/* Responsive tweaks */
+@media (max-width: 650px) {
+  .nav input {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 5px;
+  }
+
+  .nav {
+    gap: 10px;
+  }
+
+  .tutorial {
+    width: 95%;
+    padding: 12px 15px;
+  }
+}
+
+
+
+.homeTutorials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:900px;
+margin:40px auto;
+}
+
+.homeTitle{
+text-align:center;
+margin-top:40px;
+}
+
+.featured{
+background:white;
+padding:20px;
+border-radius:8px;
+max-width:600px;
+margin:30px auto;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.navBtn.active{
+font-weight:bold;
+text-decoration:underline;
+}
+
+#tutorialCount{
+text-align:center;
+margin:15px;
+font-weight:bold;
+}
+
+
+
+
+
+
+
+.tutorialPageTitle{
+text-align:center;
+margin-top:30px;
+}
+
+#tutorialCount{
+text-align:center;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+#clearSearch{
+padding:6px 10px;
+border:none;
+border-radius:5px;
+background:#1e874b;
+color:white;
+cursor:pointer;
+}
+
+#clearSearch:hover{
+background:#166639;
+}
+
+
+
+
+
+
+/* Tutorial page title */
+
+.tutorialPageTitle{
+text-align:center;
+margin-top:30px;
+}
+
+/* tutorial counter */
+
+#tutorialCount{
+text-align:center;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+
+/* tutorial card improvements */
+
+.tutorial{
+border-left:6px solid #27ae60;
+cursor:pointer;
+}
+
+
+/* tutorial images */
+
+.tutorialImg{
+width:100%;
+border-radius:5px;
+margin-bottom:10px;
+}
+
+
+/* category tag */
+
+.tag{
+background:#27ae60;
+color:white;
+padding:3px 8px;
+border-radius:5px;
+font-size:12px;
+margin-left:8px;
+}
+
+
+/* collapsible tutorial content */
+
+.tutorial .steps,
+.tutorial .ingredients{
+display:none;
+}
+
+.tutorial.open .steps,
+.tutorial.open .ingredients{
+display:block;
+}
+
+
+
+
+
+
+
+
+
+
+/* Tutorial page title */
+
+.tutorialPageTitle{
+text-align:center;
+margin-top:30px;
+}
+
+/* tutorial counter */
+
+#tutorialCount{
+text-align:center;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+
+/* tutorial card improvements */
+
+.tutorial{
+border-left:6px solid #27ae60;
+cursor:pointer;
+}
+
+
+/* tutorial images */
+
+.tutorialImg{
+width:100%;
+border-radius:5px;
+margin-bottom:10px;
+}
+
+
+/* category tag */
+
+.tag{
+background:#27ae60;
+color:white;
+padding:3px 8px;
+border-radius:5px;
+font-size:12px;
+margin-left:8px;
+}
+
+
+/* collapsible tutorial content */
+
+.tutorial .steps,
+.tutorial .ingredients{
+display:none;
+}
+
+.tutorial.open .steps,
+.tutorial.open .ingredients{
+display:block;
+}
+
+
+/* clear button */
+
+#clearSearch{
+padding:6px 10px;
+border:none;
+border-radius:5px;
+background:#1e874b;
+color:white;
+cursor:pointer;
+}
+
+#clearSearch:hover{
+background:#166639;
+}
+
+
+
+
+.navBtn[data-filter="all"]{
+font-weight:bold;
+color:#fff;
+background: rgba(255,255,255,0.2);
+padding:4px 10px;
+border-radius:5px;
+}
+
+.navBtn[data-filter="all"]:hover{
+background: rgba(255,255,255,0.35);
+}
+
+
+.logo{
+    color: white;
+    text-decoration: none;
+}
+
+.logo:hover{
+text-decoration: underline;
+}
+
+
+.tutorial:hover{
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* DARK MODE CSS */
+body.dark {
+  background: #121212;
+  color: #f0f0f0;
+}
+
+

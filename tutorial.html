@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>HowToHub Tutorials</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="nav">
+
+<a href="./index.html" class="logo">
+<img src="images/how-to_logo-removebg-preview.png" alt="HowToHub">
+</a>
+<div class="navbtns">
+<a href="./tutorial.html" class="logo" data-filter="all">All Tutorials</a>
+<a href="#" class="navBtn" data-filter="popular">Popular</a>
+<a href="#" class="navBtn" data-filter="food">Food</a>
+</div>
+<div class="navSearch">
+<input id="search" type="text" placeholder="Search tutorials...">
+<button id="clearSearch">Clear</button>
+</div>
+
+</div>
+
+<h2 class="tutorialPageTitle">Browse Tutorials</h2>
+
+<p id="tutorialCount"></p>
+
+<div id="allTutorials">
+
+
+<!-- Tutorial Template (Duplicate this to add more tutorials) -->
+
+<div class="tutorial" data-category="food">
+<h3>
+How to Make Pancakes  
+<span class="tag">Food</span>
+</h3>
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/qE5ycgqswGY?si=VKly6LL5hOkzGPxa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<ul class="ingredients">
+<li>1 cup flour</li>
+<li>1 egg</li>
+<li>1 cup milk</li>
+<li>1 tbsp sugar</li>
+<li>1 tsp baking powder</li>
+</ul>
+
+<ol class="steps">
+<li>Mix ingredients</li>
+<li>Heat pan</li>
+<li>Pour batter</li>
+<li>Cook until golden</li>
+</ol>
+
+</div>
+
+
+<div class="tutorial" data-category="food">
+<h3>
+How to Make Tea
+<span class="tag">Food</span>
+</h3>
+
+<ul class="ingredients"></ul>
+
+<ol class="steps">
+<li>Boil water</li>
+<li>Steep tea bag</li>
+<li>Pour into cup</li>
+</ol>
+
+</div>
+
+
+<div class="tutorial" data-category="popular">
+<h3>
+How to Tie a Tie
+<span class="tag">Popular</span>
+</h3>
+
+<ol class="steps">
+<li>Place tie around neck</li>
+<li>Cross wide end</li>
+<li>Loop through</li>
+<li>Tighten knot</li>
+</ol>
+
+</div>
+
+
+<div class="tutorial" data-category="popular">
+<h3>
+How to Clean Your Keyboard
+  <span class="tag">Popular</span>
+</h3>
+
+<ol class="steps">
+<li>Turn keyboard upside down</li>
+<li>Shake debris out</li>
+<li>Use compressed air</li>
+</ol>
+
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
